@@ -1,0 +1,4 @@
+{  "login": {"url":"https://healthapp.yaksha.com/","username":"admin","password":"pass123"},
+  "patient": {"salutation":"Mr.","firstName":"Shubha","middleName":"Kuma","lastName":"Doe","dateOfBirth":"1997-01-23","gender":"Male","phoneNumber":"9823555125","country":"India","county":"Bangalore Urban","address":"123 Maple Street","wardNumber":"12","email":"shubham12@example.com","dialysisPatient":"No"},
+  "mandatoryFields":{"basicInformation":["First Name","Last Name","Gender"],"addressInformation":["Address","Country","County"]}
+}
