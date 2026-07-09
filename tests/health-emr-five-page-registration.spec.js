@@ -1,4 +1,3 @@
-//To test the github repos
 // tests/health-emr-five-page-registration.spec.js
 
 const { test, expect } = require('@playwright/test');
